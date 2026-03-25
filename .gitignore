@@ -1,0 +1,7 @@
+node_modules/
+.upm/
+.cache/
+.local/
+.agents/
+.replit
+replit.nix
